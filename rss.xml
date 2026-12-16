@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Zicheng Weng — Study Notes</title>
+    <link>https://mrch1io.github.io/blog</link>
+    <description>Zicheng Weng’s controlled experiments in language model training and test-time reasoning, local inference systems, and 26 first-principles technical notes.</description>
+    <language>en</language>
+    <item>
+      <title>Timing a GPU kernel and an entire request</title>
+      <link>https://mrch1io.github.io/blog/cuda-timing</link>
+      <guid>https://mrch1io.github.io/blog/cuda-timing</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A CUDA event measures a point on a stream. A person waiting for an answer experiences a different interval. I want both clocks in my inference experiments.</description>
+    </item>
+    <item>
+      <title>Reading Jianlin Su on Batch-Size Scaling: Why SGD Scales Linearly, AdamW Scales as √B, and Muon Shifts the Critical Batch</title>
+      <link>https://mrch1io.github.io/blog/batch-size-lr-scaling-and-muon</link>
+      <guid>https://mrch1io.github.io/blog/batch-size-lr-scaling-and-muon</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Deriving optimal learning-rate scaling from second-order Taylor expansion and Jianlin Su&apos;s mean-field approximation: resolving the linear-vs-square-root rule contradiction, explaining Adam&apos;s non-monotonic surge peak, and checking how Muon&apos;s spectral whitening shifts critical batch size.</description>
+    </item>
+    <item>
+      <title>Reading Jianlin Su on Muon: Spectral Steepest Descent, Newton-Schulz, and Update-RMS Scaling</title>
+      <link>https://mrch1io.github.io/blog/muon-spectral-steepest-descent</link>
+      <guid>https://mrch1io.github.io/blog/muon-spectral-steepest-descent</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Scratchpad derivations from Jianlin Su&apos;s two notes on the Muon optimizer: solving steepest descent under an operator-norm ball, why a 5-step odd polynomial avoids SVD, and a subtle tension between Moonshot&apos;s √max(d_out, d_in) RMS matching and μP width transfer.</description>
+    </item>
+    <item>
+      <title>Reading Jianlin Su on Linear Attention: From Outer-Product Interference to Gated DeltaNet and Short Convs</title>
+      <link>https://mrch1io.github.io/blog/linear-attention-to-gated-deltanet</link>
+      <guid>https://mrch1io.github.io/blog/linear-attention-to-gated-deltanet</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Tracing Jianlin Su&apos;s history of linear attention after finishing my MLA cache note: why naive outer-product accumulation hits an O(d_k) interference wall, how one step of online least-squares gradient descent derives the erase-and-write Delta rule, and why Q/K/V short convolutions are essential.</description>
+    </item>
+    <item>
+      <title>Reading Jianlin Su on MLA: Weight Absorption, Why RoPE Blocks Associativity, and Decode Roofline Math</title>
+      <link>https://mrch1io.github.io/blog/from-mha-to-mla-kv-compression</link>
+      <guid>https://mrch1io.github.io/blog/from-mha-to-mla-kv-compression</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Working through Jianlin Su&apos;s derivation from MHA/GQA/MQA to Multi-head Latent Attention (MLA): how associative weight absorption turns low-rank MHA into single-cache MQA at decode time, why relative RoPE breaks absorption, and how absorbed MLA shifts decode arithmetic intensity past the A100 roofline ridge.</description>
+    </item>
+    <item>
+      <title>When Architecture Comparisons Hide a Learning-Rate Confound</title>
+      <link>https://mrch1io.github.io/blog/query-lr-confound</link>
+      <guid>https://mrch1io.github.io/blog/query-lr-confound</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Why applying the same nominal AdamW learning rate to full-rank and low-rank routing produces 2.4–3.8× different score updates—and three upstream pitfalls uncovered before running 34 paired 1B-token experiments.</description>
+    </item>
+    <item>
+      <title>What Pre-Registered Tests Taught Me About Negative Results</title>
+      <link>https://mrch1io.github.io/blog/preregistered-negative-results</link>
+      <guid>https://mrch1io.github.io/blog/preregistered-negative-results</guid>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Two moments from ExecExit and Learn English with Manga where fixing upstream test inputs or moving to an untouched held-out set overturned promising pilot metrics.</description>
+    </item>
+    <item>
+      <title>What happens when a KV cache write fails halfway through?</title>
+      <link>https://mrch1io.github.io/blog/kv-cache-rollback</link>
+      <guid>https://mrch1io.github.io/blog/kv-cache-rollback</guid>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A two-layer counterexample explains why I keep a length for each layer and roll back a failed forward pass without copying the cache.</description>
+    </item>
+    <item>
+      <title>From CS336 &amp; CMU 15-213 to Local 8 GB GPU Inference</title>
+      <link>https://mrch1io.github.io/blog/systems-to-8gb-local-inference</link>
+      <guid>https://mrch1io.github.io/blog/systems-to-8gb-local-inference</guid>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
+      <description>How memory accounting, bitmask state compression, and small LoRA routers connect systems coursework to responsive local AI tools.</description>
+    </item>
+    <item>
+      <title>Why five Chinese queries gave every document the same score</title>
+      <link>https://mrch1io.github.io/blog/bm25-chinese-queries</link>
+      <guid>https://mrch1io.github.io/blog/bm25-chinese-queries</guid>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
+      <description>RepoRouter’s keyword search returned plausible filenames even when the query had disappeared. I traced the failure to a regex and repeated the comparison on a fixed index.</description>
+    </item>
+    <item>
+      <title>Reading Jianlin Su on Attention Scaling: Shannon Entropy Invariance and Why Long Context Needs log(n)</title>
+      <link>https://mrch1io.github.io/blog/entropy-invariant-attention-and-logn</link>
+      <guid>https://mrch1io.github.io/blog/entropy-invariant-attention-and-logn</guid>
+      <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Following up on the entropy-dilution footnote in my RoPE β-radix note via Jianlin Su&apos;s derivation: why 1/√d_k ignores sequence length, how holding Shannon entropy invariant yields λ ∝ log(n)/√d_k, and why row-wise query scaling costs zero extra HBM traffic in FlashAttention.</description>
+    </item>
+    <item>
+      <title>Reading Jianlin Su: RoPE as a β-Radix Numeral System and Why NTK Base Scaling Works</title>
+      <link>https://mrch1io.github.io/blog/rope-beta-radix-and-ntk-scaling</link>
+      <guid>https://mrch1io.github.io/blog/rope-beta-radix-and-ntk-scaling</guid>
+      <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Following up on my complex-plane RoPE derivation via Jianlin Su&apos;s β-radix analogy: why direct extrapolation breaks only on the most significant digits, why linear interpolation blurs local resolution, and how changing the radix base derives the b·s^(d/(d-2)) rule in three lines.</description>
+    </item>
+    <item>
+      <title>Reading Jianlin Su on MoE Load Balancing: Auxiliary-Loss Interference, Loss-Free Bias, and Dual Shadow Prices</title>
+      <link>https://mrch1io.github.io/blog/moe-loss-free-load-balancing</link>
+      <guid>https://mrch1io.github.io/blog/moe-loss-free-load-balancing</guid>
+      <pubDate>Sun, 04 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Closing the loop on my MoE routing and all-to-all traffic notes via Jianlin Su&apos;s MoE Odyssey: why classical auxiliary losses act as STE penalties that fight task specialisation, and how DeepSeek&apos;s additive routing bias emerges directly as a Lagrangian dual multiplier.</description>
+    </item>
+    <item>
+      <title>A Token’s Round Trip Through Two Experts</title>
+      <link>https://mrch1io.github.io/blog/expert-parallelism</link>
+      <guid>https://mrch1io.github.io/blog/expert-parallelism</guid>
+      <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Eight tokens take sixteen routes. I trace the return trip, count the bytes that cross GPUs and find how nine assignments can land on one device.</description>
+    </item>
+    <item>
+      <title>Sparse MoE Routing from First Principles: STE Gradients, Pre-Top-K Normalisation, and Fine-Grained Experts</title>
+      <link>https://mrch1io.github.io/blog/moe-gating-gradients-and-architecture</link>
+      <guid>https://mrch1io.github.io/blog/moe-gating-gradients-and-architecture</guid>
+      <pubDate>Mon, 28 Sep 2026 00:00:00 GMT</pubDate>
+      <description>Why discrete expert selection receives zero gradient, how first-order REINFORCE collapses into multiplicative gating without stop-gradient hacks, why global softmax beats post-Top-K renormalisation, and how shared + fine-grained experts stabilise modern MoEs.</description>
+    </item>
+    <item>
+      <title>Deriving RoPE from First Principles: Complex Polar Rotations to Elementwise Kernels</title>
+      <link>https://mrch1io.github.io/blog/deriving-rope-from-complex-rotations</link>
+      <guid>https://mrch1io.github.io/blog/deriving-rope-from-complex-rotations</guid>
+      <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
+      <description>Starting from the cross-term coupling of additive sinusoidal embeddings, solving the 2D complex inner-product functional equation for relative-distance invariance, and reducing the high-dimensional rotation matrix to two elementwise products.</description>
+    </item>
+    <item>
+      <title>Full Attention Residuals: PreNorm Dilution vs. the Memory-Bandwidth Tax</title>
+      <link>https://mrch1io.github.io/blog/full-attnres-dilution-and-throughput</link>
+      <guid>https://mrch1io.github.io/blog/full-attnres-dilution-and-throughput</guid>
+      <pubDate>Sat, 05 Sep 2026 00:00:00 GMT</pubDate>
+      <description>Ablation notes comparing 4-layer and 12-layer PreNorm Transformers at 2k and 10k steps: why depth-wise attention accelerates early optimisation, and why a 0.054% parameter addition costs 3.08× wall-clock training time.</description>
+    </item>
+    <item>
+      <title>Which Activations Can I Split Across Four GPUs?</title>
+      <link>https://mrch1io.github.io/blog/sequence-parallelism</link>
+      <guid>https://mrch1io.github.io/blog/sequence-parallelism</guid>
+      <pubDate>Sun, 30 Aug 2026 00:00:00 GMT</pubDate>
+      <description>I follow one token through a Transformer MLP to see where each GPU can keep a 16 MiB slice and where it needs all 64 MiB.</description>
+    </item>
+    <item>
+      <title>Why Adding 1 to a Matrix Dimension Can Cliff-Drop GPU Throughput</title>
+      <link>https://mrch1io.github.io/blog/tile-alignment-and-wave-quantization</link>
+      <guid>https://mrch1io.github.io/blog/tile-alignment-and-wave-quantization</guid>
+      <pubDate>Mon, 24 Aug 2026 00:00:00 GMT</pubDate>
+      <description>Tracing how changing a GEMM dimension from 1792 to 1793 pushes an A100 from 98 single-wave tiles to 120 two-wave tiles—leaving 88.9% of streaming multiprocessors idle in the tail wave.</description>
+    </item>
+    <item>
+      <title>Why the same weights cost more per token during decoding</title>
+      <link>https://mrch1io.github.io/blog/roofline-prefill-decode</link>
+      <guid>https://mrch1io.github.io/blog/roofline-prefill-decode</guid>
+      <pubDate>Tue, 18 Aug 2026 00:00:00 GMT</pubDate>
+      <description>I count the bytes and operations in one projection to see what a long prompt can share across tokens and what a single decoding step has to pay for again.</description>
+    </item>
+    <item>
+      <title>Unpacking FlashAttention: HBM Traffic, Tiling, and Online Softmax Rescaling</title>
+      <link>https://mrch1io.github.io/blog/unpacking-flashattention</link>
+      <guid>https://mrch1io.github.io/blog/unpacking-flashattention</guid>
+      <pubDate>Wed, 12 Aug 2026 00:00:00 GMT</pubDate>
+      <description>Connecting GPU memory hierarchy, arithmetic intensity, online softmax rescaling, and backward recomputation to explain how FlashAttention computes exact attention without materialising an N×N matrix in HBM.</description>
+    </item>
+    <item>
+      <title>Where Training Memory Actually Goes: The 16-Byte Parameter Ledger and ZeRO Sharding</title>
+      <link>https://mrch1io.github.io/blog/training-memory-accounting-and-zero</link>
+      <guid>https://mrch1io.github.io/blog/training-memory-accounting-and-zero</guid>
+      <pubDate>Wed, 05 Aug 2026 00:00:00 GMT</pubDate>
+      <description>Accounting for every byte of mixed-precision BF16 + AdamW training state (why a 7B model takes 112 GB before a single activation), and comparing communication vs. memory across DDP and ZeRO Stages 1–3.</description>
+    </item>
+    <item>
+      <title>When four microbatches equal one batch</title>
+      <link>https://mrch1io.github.io/blog/gradient-accumulation</link>
+      <guid>https://mrch1io.github.io/blog/gradient-accumulation</guid>
+      <pubDate>Wed, 29 Jul 2026 00:00:00 GMT</pubDate>
+      <description>A ten-token example shows why dividing the loss by four can change the objective when responses have different lengths.</description>
+    </item>
+    <item>
+      <title>Why a PyTorch layer can get gradients and never update</title>
+      <link>https://mrch1io.github.io/blog/pytorch-parameter-registration</link>
+      <guid>https://mrch1io.github.io/blog/pytorch-parameter-registration</guid>
+      <pubDate>Sun, 19 Jul 2026 00:00:00 GMT</pubDate>
+      <description>A weight can have a nonzero gradient and still be missing from both the optimiser and the checkpoint. Here is a two-weight test I use to separate those questions.</description>
+    </item>
+    <item>
+      <title>What RMSNorm leaves in the residual stream</title>
+      <link>https://mrch1io.github.io/blog/rmsnorm-and-residuals</link>
+      <guid>https://mrch1io.github.io/blog/rmsnorm-and-residuals</guid>
+      <pubDate>Wed, 08 Jul 2026 00:00:00 GMT</pubDate>
+      <description>I use a two-coordinate vector to tell apart normalising the input to a branch and normalising the value that travels through a Transformer.</description>
+    </item>
+    <item>
+      <title>How I keep character names in a translation without fixing their order</title>
+      <link>https://mrch1io.github.io/blog/glossary-bitmasks</link>
+      <guid>https://mrch1io.github.io/blog/glossary-bitmasks</guid>
+      <pubDate>Thu, 18 Jun 2026 00:00:00 GMT</pubDate>
+      <description>In a manga speech bubble, the translator needs freedom to reorder names. A subset of matched terms and one boundary flag are enough to describe what remains.</description>
+    </item>
+  </channel>
+</rss>
